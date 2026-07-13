@@ -1,16 +1,10 @@
-# weather_app
+A responsive mobile application built with Flutter that delivers real-time weather analytics, location-specific metrics, and multi-day climate forecasting.
 
-A new Flutter project.
+FEATURES:
+1. Real Time weather-Provides instant metrics on temperature, humidity, wind speed, and atmospheric conditions.
+2. Hourly and Weekly Forecasts-Seamlessly renders upcoming weather trends using structured UI components.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ARCHITECTURE AND TECH STACK:
+1. Framework: Flutter (Dart)
+2. API Integration: REST API integration with weather data providers (OpenWeatherMap API)
+3. UI Design: Clean, modular widget architecture (hourly_forecast_item, additional_info_item) adhering to Material Design principles.
